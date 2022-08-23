@@ -10,3 +10,16 @@ PFDRSSOT\
 password in openshift secret\
 [sso-training-idir](https://console.apps.silver.devops.gov.bc.ca/k8s/ns/6d70e7-tools/secrets/sso-training-idir)
 
+# Dev BCeID
+www.development.bceid.ca
+## DEV BCeiD Basic
+User ID: D_PSSO_BasicBCeID\
+Password:Password1234!\
+
+Last Name: Pathfinder SSO Team - Dev\
+First Name: SSO Team\
+
+First Company\
+Thrifty's\
+First Childhood Friend?\
+Paw Patrol\
