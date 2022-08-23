@@ -23,3 +23,12 @@ First Company\
 Thrifty's\
 First Childhood Friend?\
 Paw Patrol\
+
+## DEV BCeiD Personal
+
+Username: DPathfinder_Person\
+
+password: Backlog22!\
+
+My first car? Hummer\
+Childhood friend: Big Bird\
