@@ -5,3 +5,5 @@ Welcome to the BCIT_project wiki!
 <a href="http://example.com/" target="_blank">Hello, world!</a>
 
 [Hello, world!](http://example.com/){target="_blank"}
+
+[my link](https://myawesome.link)[newtab]
