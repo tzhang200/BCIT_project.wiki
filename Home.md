@@ -1,1 +1,3 @@
 Welcome to the BCIT_project wiki!
+
+<a href="https://github.com/bcgov/sso-keycloak/wiki/Using-Your-SSO-Client#setting-up-your-keycloak-client" target="_blank">abc</a>
